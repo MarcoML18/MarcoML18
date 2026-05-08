@@ -1,4 +1,4 @@
----
+<br>
 
 # 🧨 CHAOS MODE ACTIVATED 🧨
 
@@ -17,7 +17,6 @@
 </p>
 
 ```txt
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 SYSTEM STATUS: ABSOLUTE CHAOS
 
 [██████████] Bugs encontrados
@@ -28,7 +27,7 @@ SYSTEM STATUS: ABSOLUTE CHAOS
 [░░░░░░░░░░] Explicaciones racionales
 ```
 
----
+<br>
 
 ## 🧠 Mi cerebro cuando compila a la primera
 
